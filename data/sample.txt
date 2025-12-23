@@ -1,0 +1,8 @@
+A virtual assistant is a software program that uses artificial intelligence
+to understand human language and help users perform tasks.
+
+Virtual assistants can answer questions, summarize documents, give
+recommendations, and automate repetitive work.
+
+They are commonly used in customer support, education, healthcare,
+and enterprise applications.

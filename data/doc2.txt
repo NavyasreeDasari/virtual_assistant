@@ -1,0 +1,21 @@
+IT Support Guide
+
+Login Issues:
+If a user forgets their password, they should use the "Forgot Password" option.
+After three failed login attempts, the account will be locked for 30 minutes.
+
+System Requirements:
+Employees should use a system with at least 8 GB of RAM for development work.
+Antivirus software must be installed and kept up to date.
+
+Software Installation:
+Only approved software should be installed on company systems.
+Requests for new software must be submitted to the IT support team.
+
+Email Usage Policy:
+Company email should be used only for official communication.
+Sharing confidential information via email is strictly prohibited.
+
+Support Contact:
+For IT-related issues, employees should contact it-support@company.com.
+Critical system failures should be reported immediately.
